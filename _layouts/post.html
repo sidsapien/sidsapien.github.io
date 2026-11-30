@@ -78,8 +78,8 @@ layout: default
                 </span>
             </div>
  
-            <!-- Mailchimp Subscribe Form -->
-            {% if site.mailchimp-list %}
+            <!-- Newsletter Subscribe Form (follow.it) -->
+            {% if site.followit-form %}
             <div class="border p-5 bg-lightblue">
                 <div class="row justify-content-between">
                     <div class="col-md-6 mb-2 mb-md-0">
@@ -90,16 +90,12 @@ layout: default
                     </div>
                     <div class="col-md-6">
                         <div class="row">
-                            <form action="https://feedburner.google.com/fb/a/mailverify" method="post" target="popupwindow" onsubmit="window.open('https://feedburner.google.com/fb/a/mailverify?uri=ssiddharth/xkbQ', 'popupwindow', 'scrollbars=yes,width=550,height=520');return true">
+                            <form action="{{ site.followit-form }}" method="post" target="_blank">
 
                             <div class="mc-field-group">
-                            
+
                                 <input type="email" placeholder="Enter e-mail address" name="email" class="required email form-control w-100" id="mce-EMAIL" autocomplete="on" required>
 
-                                <input type="hidden" value="ssiddharth/xkbQ" name="uri"/>
-
-                                <input type="hidden" name="loc" value="en_US"/>
-                            
                                 <button type="submit" value="Subscribe" name="subscribe" class="heart btn btn-success btn-block w-100 mt-2">Subscribe</button>
                             
                             </div>
