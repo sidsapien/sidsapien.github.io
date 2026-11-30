@@ -2,7 +2,7 @@
 name: 'Siddharth'
 description: 'Engineer. Computational Neuroscientist. Writer. Editor. Author of the book Founding Generations. Writes on International Affairs, History, and Politics.'
 baseurl: ''
-disqus: 'demowebsite'
+# disqus: 'your-disqus-shortname'   # uncomment to turn comments back on
 email: 'sid.sapien@gmail.com'
 followit-form: 'https://api.follow.it/subscription-form/Qm1zRHhJVy9WY2tpU0tYU1FIT2RTV21sTVZ6alNoRUZaQi9COG9yMXhPWjFkUGNTZXh1OXZ1UXlMOExsZ0VGb21NN0NlMDVwc2RCbVBWdmZTdXNDWTlBNStZR1A0NnNhWmhPY1NmQ3BSZndlMFQ3amZVT3NyNkp2VmtJVm0wWm98RXhSTnVCQjBJaGZldHFiekVFTFVaK1hGM0huVHdrdFFNQUl3MXRRbFdpbz0=/8'
 timezone: Asia/Kolkata

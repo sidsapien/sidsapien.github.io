@@ -1,4 +1,5 @@
-<!--  Don't edit anything here. Set your disqus id in _config.yml -->
+<!--  Comments show only when a disqus shortname is set in _config.yml -->
+{% if site.disqus %}
 
 <div id="comments" class="mt-5">
     <div id="disqus_thread">
@@ -16,3 +17,4 @@
     Please enable JavaScript to view the <a href="http://disqus.com/?ref_noscript">comments powered by Disqus.</a>
     </noscript>
 </div>
+{% endif %}
